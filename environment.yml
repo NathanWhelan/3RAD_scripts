@@ -1,0 +1,13 @@
+# Conda environment for 3RAD_scripts.
+#   conda env create -f environment.yml
+#   conda activate 3rad
+name: 3rad
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - stacks=2.68        # process_radtags, clone_filter, denovo_map.pl, populations
+  - python=3.12
+  - matplotlib-base    # paris_optimize.py plots (includes Pillow for --image jpeg)
+  - openpyxl           # paris_optimize.py spreadsheet
